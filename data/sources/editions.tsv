@@ -1,0 +1,5 @@
+# One row per edition of OLAF. Read by tools/import_items.py.
+n	year	own_number	host	dates	place	web
+1	2013	1		November 18, 2013	Berkeley, CA, USA	
+2	2016	2	isfpga	February 21, 2016	Monterey, CA, USA	https://arxiv.org/abs/1605.08149
+3	2017	3	isfpga	February 22, 2017	Monterey, CA, USA	https://arxiv.org/abs/1704.08802

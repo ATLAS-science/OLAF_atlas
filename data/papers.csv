@@ -1,0 +1,26 @@
+edition,year,kind,title,people,session,track,programme
+2,2016,session,Organizers,,,,olaf2016.txt
+2,2016,talk,Organizing committee,Hayden Kwok-Hay So (organizer); John Wawrzynek (organizer),Organizers,,olaf2016.txt
+2,2016,session,Papers,,,,olaf2016.txt
+2,2016,paper,Automated Space/Time Scaling of Streaming Task Graph,Hossein Omidian; Guy Lemieux,Papers,,olaf2016.txt
+2,2016,paper,An Area-Efficient FPGA Overlay Architecture using Time-multiplexed DSP Block based Functional Units,Xiangwei Li; Abhishek Jain; Douglas L. Maskell; Suhaib A. Fahmy,Papers,,olaf2016.txt
+2,2016,paper,High Level Synthesis with a Dataflow Architectural Template,Shaoyi Cheng; John Wawrzynek,Papers,,olaf2016.txt
+2,2016,paper,Reliability-Aware Overlay Architectures for FPGAs: Features and Design Challenges,Mihalis Psarakis,Papers,,olaf2016.txt
+2,2016,paper,GRVI Phalanx: A Massively Parallel RISC-V FPGA Accelerator Accelerator,Jan Gray,Papers,,olaf2016.txt
+2,2016,paper,Soft GPGPUs for Embedded FPGAs: An Architectural Evaluation,Kevin Andryc; Tedy Thomas; Russell Tessier,Papers,,olaf2016.txt
+2,2016,paper,A Soft Processor Overlay with Tightly-coupled FPGA Accelerator,Ho-Cheung Ng; Cheng Liu; Hayden Kwok-Hay So,Papers,,olaf2016.txt
+2,2016,paper,Enabling Effective FPGA Debug using Overlays: Opportunities and Challenges,Fatemeh Eslami; Eddie Hung; Steven Wilton,Papers,,olaf2016.txt
+2,2016,paper,A Dynamic Overlay Supporting Just-In-Time Assembly to Construct Customized Hardware Accelerators,Zeyad Aklah; Sen Ma; David Andrews,Papers,,olaf2016.txt
+2,2016,session,Panel,,,,olaf2016.txt
+2,2016,panel,"I need that last MHz of performance, take that overlay away!",Guy Lemieux (panelist); Jan Gray (panelist); Hayden Kwok-Hay So (panelist); Steve Trimberger (panelist); Peter Yiannacouras (panelist),Panel,,olaf2016.txt
+3,2017,session,Organizers,,,,olaf2017.txt
+3,2017,talk,Organizing committee,Hayden Kwok-Hay So (organizer); John Wawrzynek (organizer),Organizers,,olaf2017.txt
+3,2017,session,Talk,,,,olaf2017.txt
+3,2017,talk,The State of FPGA Overlays,Hayden Kwok-Hay So,Talk,,olaf2017.txt
+3,2017,session,Papers,,,,olaf2017.txt
+3,2017,paper,Pixie: A heterogeneous Virtual Coarse-Grained Reconfigurable Array for high performance image processing applications,Amit Kulkarni; Dirk Stroobandt; Andre Werner; Florian Fricke; Michael Huebner,Papers,,olaf2017.txt
+3,2017,paper,Resource-Aware Just-in-Time OpenCL Compiler for Coarse-Grained FPGA Overlays,Abhishek Jain; Douglas L. Maskell; Suhaib A. Fahmy,Papers,,olaf2017.txt
+3,2017,paper,"A Scalable, Low-Overhead Finite-State Machine Overlay for Rapid FPGA Application Development",David Wilson; Greg Stitt,Papers,,olaf2017.txt
+3,2017,paper,Out-of-order dataflow scheduling for FPGA Overlays,Siddhartha; Nachiket Kapre,Papers,,olaf2017.txt
+3,2017,paper,"GRVI Phalanx On Xilinx Virtex UltraScale+: A 1,680-core, 26 MB RISC-V Parallel Processor Overlay",Jan Gray,Papers,,olaf2017.txt
+3,2017,paper,"TinBiNN: Tiny Binarized Neural Network Overlay in Less Than 5,000 4-LUTs",Joe Edwards; Joel Vandergriendt; Aaron Severance; Abdullah Raouf; Tom Watzka; Satwant Singh; Guy Lemieux,Papers,,olaf2017.txt

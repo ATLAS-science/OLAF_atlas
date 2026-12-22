@@ -1,0 +1,27 @@
+# One row per programme item of OLAF. Read by tools/import_items.py.
+year	kind	title	people	source
+2016	session	Organizers		https://arxiv.org/abs/1605.08149
+2016	talk	Organizing committee	Hayden Kwok-Hay So [organizer]#95/4575;John Wawrzynek [organizer]#w/JohnWawrzynek	https://arxiv.org/abs/1605.08149
+2016	session	Papers		https://arxiv.org/abs/1605.08149
+2016	paper	Automated Space/Time Scaling of Streaming Task Graph	Hossein Omidian#141/9280;Guy Lemieux#93/6343	https://arxiv.org/abs/1605.08149
+2016	paper	An Area-Efficient FPGA Overlay Architecture using Time-multiplexed DSP Block based Functional Units	Xiangwei Li#120/9389;Abhishek Jain#132/8103;Douglas Maskell#63/6663;Suhaib Fahmy#83/2660	https://arxiv.org/abs/1605.08149
+2016	paper	High Level Synthesis with a Dataflow Architectural Template	Shaoyi Cheng#82/9240;John Wawrzynek#w/JohnWawrzynek	https://arxiv.org/abs/1605.08149
+2016	paper	Reliability-Aware Overlay Architectures for FPGAs: Features and Design Challenges	Mihalis Psarakis#80/1382	https://arxiv.org/abs/1605.08149
+2016	paper	GRVI Phalanx: A Massively Parallel RISC-V FPGA Accelerator Accelerator	Jan Gray#131/4860	https://arxiv.org/abs/1605.08149
+2016	paper	Soft GPGPUs for Embedded FPGAs: An Architectural Evaluation	Kevin Andryc#65/7786;Tedy Thomas#167/9938;Russell Tessier#23/2353	https://arxiv.org/abs/1605.08149
+2016	paper	A Soft Processor Overlay with Tightly-coupled FPGA Accelerator	Ho-Cheung Ng#140/2264;Cheng Liu#;Hayden Kwok-Hay So#95/4575	https://arxiv.org/abs/1605.08149
+2016	paper	Enabling Effective FPGA Debug using Overlays: Opportunities and Challenges	Fatemeh Eslami#02/7331;Eddie Hung#16/4125;Steven Wilton#w/StevenJEWilton	https://arxiv.org/abs/1605.08149
+2016	paper	A Dynamic Overlay Supporting Just-In-Time Assembly to Construct Customized Hardware Accelerators	Zeyad Aklah#160/7658;Sen Ma#84/7485;David Andrews#25/4212-1	https://arxiv.org/abs/1605.08149
+2016	session	Panel		https://arxiv.org/abs/1605.08149
+2016	panel	I need that last MHz of performance, take that overlay away!	Guy Lemieux [panelist]#93/6343;Jan Gray [panelist]#131/4860;Hayden Kwok-Hay So [panelist]#95/4575;Steve Trimberger [panelist]#98/1488;Peter Yiannacouras [panelist]#61/3852	https://arxiv.org/abs/1605.08149
+2017	session	Organizers		https://arxiv.org/abs/1704.08802
+2017	talk	Organizing committee	Hayden Kwok-Hay So [organizer]#95/4575;John Wawrzynek [organizer]#w/JohnWawrzynek	https://arxiv.org/abs/1704.08802
+2017	session	Talk		https://arxiv.org/abs/1704.08802
+2017	talk	The State of FPGA Overlays	Hayden Kwok-Hay So#95/4575	https://arxiv.org/abs/1704.08802
+2017	session	Papers		https://arxiv.org/abs/1704.08802
+2017	paper	Pixie: A heterogeneous Virtual Coarse-Grained Reconfigurable Array for high performance image processing applications	Amit Kulkarni#;Dirk Stroobandt#14/2499;Andre Werner#;Florian Fricke#177/3254;Michael Huebner#56/2900	https://arxiv.org/abs/1704.08802
+2017	paper	Resource-Aware Just-in-Time OpenCL Compiler for Coarse-Grained FPGA Overlays	Abhishek Jain#132/8103;Douglas L. Maskell#63/6663;Suhaib A. Fahmy#83/2660	https://arxiv.org/abs/1704.08802
+2017	paper	A Scalable, Low-Overhead Finite-State Machine Overlay for Rapid FPGA Application Development	David Wilson#23/794-4;Greg Stitt#15/1667	https://arxiv.org/abs/1704.08802
+2017	paper	Out-of-order dataflow scheduling for FPGA Overlays	Siddhartha#153/0648;Nachiket Kapre#47/5106	https://arxiv.org/abs/1704.08802
+2017	paper	GRVI Phalanx On Xilinx Virtex UltraScale+: A 1,680-core, 26 MB RISC-V Parallel Processor Overlay	Jan Gray#131/4860	https://arxiv.org/abs/1704.08802
+2017	paper	TinBiNN: Tiny Binarized Neural Network Overlay in Less Than 5,000 4-LUTs	Joe Edwards#141/9220;Joel Vandergriendt#238/0268;Aaron Severance#15/9240;Abdullah Raouf#238/0344;Tom Watzka#238/0430;Satwant Singh#65/4026;Guy Lemieux#93/6343	https://arxiv.org/abs/1704.08802

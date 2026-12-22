@@ -1,0 +1,17 @@
+# OLAF 2016 (2nd OLAF), held with ISFPGA 2016
+# source: https://arxiv.org/abs/1605.08149 (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Hayden Kwok-Hay So {Hayden Kwok-Hay So Dblpjfxefhf} [organizer]; John Wawrzynek {John Wawrzynek Dblpwxjohnwawrzynek} [organizer]
+@session Papers | 
+Automated Space/Time Scaling of Streaming Task Graph | Hossein Omidian {Hossein Omidian Dblpbebxjcia}; Guy Lemieux {Guy Lemieux Dblpjdxgded}
+An Area-Efficient FPGA Overlay Architecture using Time-multiplexed DSP Block based Functional Units | Xiangwei Li {Xiangwei Li Dblpbcaxjdij}; Abhishek Jain {Abhishek Jain Dblpbdcxibad}; Douglas Maskell {Douglas L. Maskell Dblpgdxgggd}; Suhaib Fahmy {Suhaib A. Fahmy Dblpidxcgga}
+High Level Synthesis with a Dataflow Architectural Template | Shaoyi Cheng {Shaoyi Cheng Dblpicxjcea}; John Wawrzynek {John Wawrzynek Dblpwxjohnwawrzynek}
+Reliability-Aware Overlay Architectures for FPGAs: Features and Design Challenges | Mihalis Psarakis {Mihalis Psarakis Dblpiaxbdic}
+GRVI Phalanx: A Massively Parallel RISC-V FPGA Accelerator Accelerator | Jan Gray {Jan Gray Dblpbdbxeiga}
+Soft GPGPUs for Embedded FPGAs: An Architectural Evaluation | Kevin Andryc {Kevin Andryc Dblpgfxhhig}; Tedy Thomas {Tedy Thomas Dblpbghxjjdi}; Russell Tessier {Russell Tessier Dblpcdxcdfd}
+A Soft Processor Overlay with Tightly-coupled FPGA Accelerator | Ho-Cheung Ng {Ho-Cheung Ng Dblpbeaxccge}; Cheng Liu; Hayden Kwok-Hay So {Hayden Kwok-Hay So Dblpjfxefhf}
+Enabling Effective FPGA Debug using Overlays: Opportunities and Challenges | Fatemeh Eslami {Fatemeh Eslami Dblpacxhddb}; Eddie Hung {Eddie Hung Dblpbgxebcf}; Steven Wilton {Steven Wilton Dblpwxstevenjewilton}
+A Dynamic Overlay Supporting Just-In-Time Assembly to Construct Customized Hardware Accelerators | Zeyad Aklah {Zeyad Aklah Dblpbgaxhgfi}; Sen Ma {Sen Ma Dblpiexheif}; David Andrews {David Andrews Dblpcfxecbcyb}
+@session Panel | 
+@panel I need that last MHz of performance, take that overlay away! | Guy Lemieux {Guy Lemieux Dblpjdxgded} [panelist]; Jan Gray {Jan Gray Dblpbdbxeiga} [panelist]; Hayden Kwok-Hay So {Hayden Kwok-Hay So Dblpjfxefhf} [panelist]; Steve Trimberger {Steve Trimberger Dblpjixbeii} [panelist]; Peter Yiannacouras {Peter Yiannacouras Dblpgbxdifc} [panelist]

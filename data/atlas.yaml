@@ -1,0 +1,22 @@
+# Settings of the OLAF atlas. Read by tools/build_atlas.py.
+id: olaf
+short: "OLAF"
+name: "International Workshop on Overlay Architectures for FPGAs"
+edition_word: workshop
+repo: https://github.com/ATLAS-science/OLAF_atlas
+site: https://atlas-science.github.io/OLAF_atlas/
+intro: >-
+  Every circle is a person who took part in OLAF, the International Workshop on Overlay Architectures for FPGAs:
+  a workshop on overlays: a second, simpler machine laid over an FPGA, so that programs can be loaded in seconds instead of hours. The first OLAF met on its own at the University of California, Berkeley, in 2013; the next two met with ISFPGA in 2016 and 2017.
+  It has its own organizers.
+  A line joins two people who wrote a paper together; a thicker line means more joint papers.
+  The people are matched with dblp, the computer science bibliography, which gives every author an id of their own;
+  the papers come from the workshop pages (https://olaf.eecs.berkeley.edu/) and its proceedings on arXiv (https://arxiv.org/abs/1605.08149, https://arxiv.org/abs/1704.08802).
+# e-mail for suggestions and corrections, coded (base64) so that robots do not collect it;
+# the page shows it only when the button "Suggestions & corrections" is pressed
+contact_code: ZGFuaWxhLmdvcm9kZWNreUBnbWFpbC5jb20=
+gaps: >-
+  Not complete yet: the programme of the first workshop (2013).
+talks_note: >-
+  Keynotes, talks, panels and organizers are shown with a label and counted apart from the papers; choose what to
+  see in the list “Show”.
