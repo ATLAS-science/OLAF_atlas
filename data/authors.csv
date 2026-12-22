@@ -1,0 +1,40 @@
+person_id,name,other_spellings,papers,industry_papers,demonstrations,posters,journal_papers,talks,sessions_chaired,first_year,last_year,workshops,coauthors,group_rank,confidence,why
+name:guy-lemieux-dblpjdxgded,Guy Lemieux,,2,0,0,0,0,1,0,2016,2017,2016 2017,7,0,high,one spelling of the name
+name:jan-gray-dblpbdbxeiga,Jan Gray,,2,0,0,0,0,1,0,2016,2017,2016 2017,0,10,high,one spelling of the name
+name:abhishek-jain-dblpbdcxibad,Abhishek Jain,,2,0,0,0,0,0,0,2016,2017,2016 2017,3,2,high,one spelling of the name
+name:douglas-l-maskell-dblpgdxgggd,Douglas L. Maskell,Douglas Maskell,2,0,0,0,0,0,0,2016,2017,2016 2017,3,2,high,one spelling of the name
+name:suhaib-a-fahmy-dblpidxcgga,Suhaib A. Fahmy,Suhaib Fahmy,2,0,0,0,0,0,0,2016,2017,2016 2017,3,2,high,one spelling of the name
+name:hayden-kwok-hay-so-dblpjfxefhf,Hayden Kwok-Hay So,,1,0,0,0,0,4,0,2016,2017,2016 2017,2,5,high,one spelling of the name
+name:john-wawrzynek-dblpwxjohnwawrzynek,John Wawrzynek,,1,0,0,0,0,2,0,2016,2017,2016 2017,1,8,high,one spelling of the name
+name:aaron-severance-dblpbfxjcea,Aaron Severance,,1,0,0,0,0,0,0,2017,2017,2017,6,0,high,one spelling of the name
+name:abdullah-raouf-dblpcdixadee,Abdullah Raouf,,1,0,0,0,0,0,0,2017,2017,2017,6,0,high,one spelling of the name
+name:amit-kulkarni,Amit Kulkarni,,1,0,0,0,0,0,0,2017,2017,2017,4,1,high,one spelling of the name
+name:andre-werner,Andre Werner,,1,0,0,0,0,0,0,2017,2017,2017,4,1,high,one spelling of the name
+name:cheng-liu,Cheng Liu,,1,0,0,0,0,0,0,2016,2016,2016,2,5,high,one spelling of the name
+name:david-andrews-dblpcfxecbcyb,David Andrews,,1,0,0,0,0,0,0,2016,2016,2016,2,3,high,one spelling of the name
+name:david-wilson-dblpcdxhjeye,David Wilson,,1,0,0,0,0,0,0,2017,2017,2017,1,7,high,one spelling of the name
+name:dirk-stroobandt-dblpbexcejj,Dirk Stroobandt,,1,0,0,0,0,0,0,2017,2017,2017,4,1,high,one spelling of the name
+name:eddie-hung-dblpbgxebcf,Eddie Hung,,1,0,0,0,0,0,0,2016,2016,2016,2,4,high,one spelling of the name
+name:fatemeh-eslami-dblpacxhddb,Fatemeh Eslami,,1,0,0,0,0,0,0,2016,2016,2016,2,4,high,one spelling of the name
+name:florian-fricke-dblpbhhxdcfe,Florian Fricke,,1,0,0,0,0,0,0,2017,2017,2017,4,1,high,one spelling of the name
+name:greg-stitt-dblpbfxbggh,Greg Stitt,,1,0,0,0,0,0,0,2017,2017,2017,1,7,high,one spelling of the name
+name:ho-cheung-ng-dblpbeaxccge,Ho-Cheung Ng,,1,0,0,0,0,0,0,2016,2016,2016,2,5,high,one spelling of the name
+name:hossein-omidian-dblpbebxjcia,Hossein Omidian,,1,0,0,0,0,0,0,2016,2016,2016,1,0,high,one spelling of the name
+name:joe-edwards-dblpbebxjcca,Joe Edwards,,1,0,0,0,0,0,0,2017,2017,2017,6,0,high,one spelling of the name
+name:joel-vandergriendt-dblpcdixacgi,Joel Vandergriendt,,1,0,0,0,0,0,0,2017,2017,2017,6,0,high,one spelling of the name
+name:kevin-andryc-dblpgfxhhig,Kevin Andryc,,1,0,0,0,0,0,0,2016,2016,2016,2,6,high,one spelling of the name
+name:michael-huebner-dblpfgxcjaa,Michael Huebner,,1,0,0,0,0,0,0,2017,2017,2017,4,1,high,one spelling of the name
+name:mihalis-psarakis-dblpiaxbdic,Mihalis Psarakis,,1,0,0,0,0,0,0,2016,2016,2016,0,11,high,one spelling of the name
+name:nachiket-kapre-dblpehxfbag,Nachiket Kapre,,1,0,0,0,0,0,0,2017,2017,2017,1,9,high,one spelling of the name
+name:russell-tessier-dblpcdxcdfd,Russell Tessier,,1,0,0,0,0,0,0,2016,2016,2016,2,6,high,one spelling of the name
+name:satwant-singh-dblpgfxeacg,Satwant Singh,,1,0,0,0,0,0,0,2017,2017,2017,6,0,high,one spelling of the name
+name:sen-ma-dblpiexheif,Sen Ma,,1,0,0,0,0,0,0,2016,2016,2016,2,3,high,one spelling of the name
+name:shaoyi-cheng-dblpicxjcea,Shaoyi Cheng,,1,0,0,0,0,0,0,2016,2016,2016,1,8,high,one spelling of the name
+name:siddhartha-dblpbfdxagei,Siddhartha,,1,0,0,0,0,0,0,2017,2017,2017,1,9,high,one spelling of the name
+name:steven-wilton-dblpwxstevenjewilton,Steven Wilton,,1,0,0,0,0,0,0,2016,2016,2016,2,4,high,one spelling of the name
+name:tedy-thomas-dblpbghxjjdi,Tedy Thomas,,1,0,0,0,0,0,0,2016,2016,2016,2,6,high,one spelling of the name
+name:tom-watzka-dblpcdixaeda,Tom Watzka,,1,0,0,0,0,0,0,2017,2017,2017,6,0,high,one spelling of the name
+name:xiangwei-li-dblpbcaxjdij,Xiangwei Li,,1,0,0,0,0,0,0,2016,2016,2016,3,2,high,one spelling of the name
+name:zeyad-aklah-dblpbgaxhgfi,Zeyad Aklah,,1,0,0,0,0,0,0,2016,2016,2016,2,3,high,one spelling of the name
+name:peter-yiannacouras-dblpgbxdifc,Peter Yiannacouras,,0,0,0,0,0,1,0,2016,2016,2016,0,-1,medium,"speaker or session chair only, known by name"
+name:steve-trimberger-dblpjixbeii,Steve Trimberger,,0,0,0,0,0,1,0,2016,2016,2016,0,-1,medium,"speaker or session chair only, known by name"
